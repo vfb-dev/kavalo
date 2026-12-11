@@ -1,5 +1,5 @@
-// See https://svelte.dev/docs/kit/types#app.d.ts
-// for information about these interfaces
+// Consulte https://svelte.dev/docs/kit/types#app.d.ts
+// para saber mais sobre essas interfaces.
 declare global {
 	namespace App {
 		// interface Error {}

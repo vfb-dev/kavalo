@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-    <title>Kavalo - Homepage</title>
+    <title>Kavalo | Estimativa de preço de carros</title>
 </svelte:head>
 
 <Menu />

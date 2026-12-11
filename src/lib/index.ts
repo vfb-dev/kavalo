@@ -1,1 +1,1 @@
-// place files you want to import through the `#lib` alias in this folder.
+// Coloque nesta pasta os arquivos que deseja importar pelo alias `#lib`.

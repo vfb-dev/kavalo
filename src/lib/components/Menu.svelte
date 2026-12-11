@@ -7,21 +7,21 @@
         <div class="flex items-center gap-3 sm:gap-6">
             <!-- Logo -->
             <a href="/">
-                <img src={logo} alt="Logo" class="h-6 sm:h-8" />
+                <img src={logo} alt="Kavalo" class="h-6 sm:h-8" />
             </a>
 
-            <!-- Divider -->
+            <!-- Separador -->
             <svg xmlns="http://www.w3.org/2000/svg" width="7" height="32" viewBox="0 0 7 32">
                 <path d="M5.9 1 1.1 31" fill="none" stroke="#D5D7E0" stroke-width="1" />
             </svg>
 
-            <!-- Subtitle -->
-            <span class="text-zinc-300">Car Price Prediction</span>
+            <!-- Subtítulo -->
+            <span class="text-zinc-300">Estimativa de preço de carros</span>
         </div>
 
         <div class="ml-auto flex items-center gap-2 sm:gap-8">
-            <a href="/" class="p-2 flex border-b-2 border-red-500 text-sm text-white hover:text-white">Home</a>
-            <a href="/" class="p-2 flex text-sm text-zinc-400 hover:text-white">About</a>
+            <a href="/" class="p-2 flex border-b-2 border-red-500 text-sm text-white hover:text-white">Início</a>
+            <a href="/" class="p-2 flex text-sm text-zinc-400 hover:text-white">Sobre</a>
             <a href="https://github.com/vfb-dev/kavalo" class="p-2 flex text-sm text-zinc-400 hover:text-white items-center gap-2">
                 GitHub
 
